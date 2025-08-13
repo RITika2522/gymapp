@@ -1,7 +1,7 @@
 // routes/mealRoutes.js
 const express = require('express');
-const { createMealPlan, getMealPlans, updateMealPlan, deleteMealPlan } = require('../controllers/mealController');
-const { protect, admin } = require('../middleware/authMiddleware');
+const { createMealPlan, getMealPlans, updateMealPlan, deleteMealPlan } = require('../controllers/mealcontroller');
+const { protect, admin } = require('../middlewares/authMiddleware');
 
 const router = express.Router();
 

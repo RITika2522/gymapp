@@ -1,7 +1,7 @@
 // routes/userRoutes.js
 const express = require('express');
-const { updateProfile, getProgress } = require('../controllers/userController');
-const { protect } = require('../middleware/authMiddleware');
+const { updateProfile, getProgress } = require('../controllers/usercontroller');
+const { protect } = require('../middlewares/authMiddleware');
 
 const router = express.Router();
 

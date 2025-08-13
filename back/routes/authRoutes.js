@@ -1,13 +1,12 @@
+// routes/authRoutes.js
 const express = require('express');
+const { registerUser, loginUser, getProfile } = require('../controllers/authcontroller');
+const { protect } = require('../middlewares/authMiddleware');
+
 const router = express.Router();
-const {
-    registerUser,
-    loginUser,
-    logoutUser
-} = require('../controllers/authcontroller');
 
 router.post('/register', registerUser);
 router.post('/login', loginUser);
-router.post('/logout', logoutUser);
+router.get('/profile', protect, getProfile);
 
 module.exports = router;

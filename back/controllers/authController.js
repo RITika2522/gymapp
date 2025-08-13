@@ -10,7 +10,7 @@ const generateToken = (id) => {
 // @route   POST /api/auth/register
 // @access  Public
 const registerUser = async (req, res) => {
-  const { name, email, password, phone, gender, height, weight, activityLevel, goal, diet } = req.body;
+  const { name, email, password, phoneNumber, gender, height, weight, age, activityLevel, goal, diet } = req.body;
 
   try {
     // Check if user exists
@@ -24,10 +24,11 @@ const registerUser = async (req, res) => {
       name,
       email,
       password,
-      phone,
+      phoneNumber,
       gender,
       height,
       weight,
+      age,
       activityLevel,
       goal,
       diet
@@ -102,5 +103,5 @@ const getProfile = async (req, res) => {
 module.exports = {
   registerUser,
   loginUser,
-  getProfile
+  getProfile,
 };

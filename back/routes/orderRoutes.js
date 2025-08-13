@@ -1,7 +1,7 @@
 // routes/orderRoutes.js
 const express = require('express');
-const { createOrder, getUserOrders, getAllOrders, updateOrderStatus } = require('../controllers/orderController');
-const { protect, admin } = require('../middleware/authMiddleware');
+const { createOrder, getUserOrders, getAllOrders, updateOrderStatus } = require('../controllers/ordercontroller');
+const { protect, admin } = require('../middlewares/authMiddleware');
 
 const router = express.Router();
 
